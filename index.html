@@ -801,6 +801,20 @@ class Component extends DCLogic {
     const enc = (p) => this.state.mediaReady ? encodeURI(p.normalize('NFD')) : undefined;
     const realAiFolders = [
       {
+        id: 'ai-holiday-2026',
+        title: 'Holiday',
+        role: '프로모션 홍보 · AI 영상 제작',
+        company: 'PORTRÉ',
+        mediaType: 'ai',
+        isReal: true,
+        description: '2026 연말 프로모션 Holiday in Portré의 무드를 전하기 위해 생성형 AI로 토끼 캐릭터와 선물 패키지가 등장하는 홀리데이 영상을 제작했습니다.',
+        media: [
+          { type: 'video', src: 'uploads/Dg80bewJS8_.mp4' },
+          { type: 'video', src: 'uploads/Dg6_QYmMqty.mp4' },
+          { type: 'video', src: 'uploads/Dg80h6zOkD7.mp4' },
+        ],
+      },
+      {
         id: 'ai-white-tomato-mist',
         title: 'White Tomato Crème Mist',
         role: '모델 화보 · AI 티징 제작',
@@ -1039,6 +1053,7 @@ class Component extends DCLogic {
     }));
 
     const videoClipFiles = [
+      'DfZE_1SBZeB.mp4', 'DfjdxgRBvQr.mp4', 'DfmDWXivSoQ.mp4', 'DfmD47ptFUP.mp4', 'DfyWG4GueDC.mp4',
       'DdlTycVBeyr.mp4', 'DdDyF5fud18.mp4', 'Dc-IrcOu23l.mp4', 'Dc26D2rRJNX.mp4', 'DdYsj06zF22.mp4',
       'DahmIqLMI_T.mp4', 'DacfMqtPwaM.mp4', 'DaSJBXSgPLp.mp4', 'DYWl80xN_Oc.mp4', 'DX8egI6RArp.mp4',
       'DX0sLGqv9Cf.mp4', 'DXYro0LD6wX.mp4', 'DW8YiZeDvXj.mp4', 'DWGXBGPjD-e.mp4', 'DUh9qvAjJkx.mp4',
@@ -1063,6 +1078,50 @@ class Component extends DCLogic {
     }));
 
     const photoRealFolders = [
+      {
+        id: 'photo-25',
+        title: 'Holiday',
+        role: 'Concept: Red, Gift, Winter Mood',
+        company: 'PORTRÉ',
+        mediaType: 'photo',
+        isReal: true,
+        description: 'Red, Gift, Winter Mood 컨셉으로 진행한 Holiday 화보입니다.',
+        media: [
+          'portre_8393.jpg', 'package-ai.jpg', 'portre_6564-ai.jpg', 'portre_8326-ai-2.jpg', 'portre_8326-ai.jpg',
+          'portre_8395.jpg', 'portre_8404.jpg', 'portre_8408.jpg', 'portre_8419.jpg', 'portre_8423.jpg',
+          'portre_8433.jpg', 'portre_8457.jpg', 'portre_8482-ai.jpg', 'portre_8482.jpg', 'portre_8517-ai.jpg',
+          'portre_8517.jpg', 'portre_8520.jpg', 'portre_8534.jpg', 'portre_8552.jpg', 'portre_8606-ai-2.jpg',
+          'portre_8606-ai-3.jpg', 'portre_8606-ai.jpg', 'portre_8617-ai.jpg', 'portre_8631-ai.jpg', 'tint-matte-ai.jpg',
+          'portre_6301.jpg', 'portre_6325.jpg', 'portre_6331.jpg', 'portre_6332.jpg', 'portre_6342.jpg',
+          'portre_6360.jpg', 'portre_6371.jpg', 'portre_6379.jpg', 'portre_6384.jpg', 'portre_6395.jpg',
+          'portre_6398.jpg', 'portre_6403.jpg', 'portre_6415.jpg', 'portre_6435.jpg', 'portre_6448.jpg',
+          'portre_6466.jpg', 'portre_6476.jpg', 'portre_6484.jpg', 'portre_6490.jpg', 'portre_6512.jpg',
+          'portre_6518.jpg', 'portre_6524.jpg', 'portre_6528.jpg', 'portre_6531.jpg', 'portre_6545.jpg',
+          'portre_6553.jpg', 'portre_6573.jpg', 'portre_6575.jpg',
+        ].map(fname => ({ type: 'image', src: 'uploads/holiday-2026/' + fname })),
+      },
+      {
+        id: 'photo-24',
+        title: 'Foaming Hand Wash Nouveau',
+        role: 'Concept: Foam, Light, Daily Ritual',
+        company: 'PORTRÉ',
+        mediaType: 'photo',
+        isReal: true,
+        description: 'Foam, Light, Daily Ritual 컨셉으로 진행한 Foaming Hand Wash Nouveau 화보입니다.',
+        media: [
+          'portre_4287.jpg', 'portre_4266.jpg', 'portre_4304.jpg', 'portre_3961.jpg', 'portre_3962.jpg',
+          'portre_3972.jpg', 'portre_3977.jpg', 'portre_3984.jpg', 'portre_3989.jpg', 'portre_3998.jpg',
+          'portre_4008.jpg', 'portre_4025.jpg', 'portre_4041.jpg', 'portre_4081.jpg', 'portre_4092.jpg',
+          'portre_4133.jpg', 'portre_4135.jpg', 'portre_4138.jpg', 'portre_4146.jpg', 'portre_4149.jpg',
+          'portre_4179.jpg', 'portre_4198.jpg', 'portre_4226.jpg', 'portre_4244.jpg', 'portre_4251.jpg',
+          'portre_4377.jpg', 'portre_4382.jpg', 'portre_4395.jpg', 'portre_4410.jpg', 'ptr_0009.jpg',
+          'ptr_0058.jpg', 'ptr_0086.jpg', 'ptr_0115.jpg', 'ptr_0177.jpg', 'ptr_0191.jpg',
+          'ptr_0222.jpg', 'ptr_0237-re.jpg', 'ptr_0303.jpg', 'ptr_0305.jpg', 'ptr_0325-re.jpg',
+          'ptr_0329.jpg', 'ptr_0370.jpg', 'ptr_0373.jpg', 'ptr_0382.jpg', 'ptr_0383-re.jpg',
+          'ptr_0390.jpg', 'ptr_0419.jpg', 'ptr_0456.jpg', 'ptr_0462.jpg', 'ptr_0495.jpg',
+          'ptr_0505.jpg', 'ptr_0515.jpg', 'ptr_0518.jpg',
+        ].map(fname => ({ type: 'image', src: 'uploads/foaming-hand-wash-nouveau/' + fname })),
+      },
       {
         id: 'photo-22',
         title: 'Daily Wear Mesh Cushion',
@@ -1354,6 +1413,30 @@ class Component extends DCLogic {
 
     const realModelFolders = [
       {
+        id: 'model-17',
+        title: 'Foaming Hand Wash Nouveau',
+        role: 'Model Visual',
+        company: 'PORTRÉ',
+        mediaType: 'model',
+        isReal: true,
+        previewImage: 'uploads/model/foaming-hand-wash-nouveau-03.jpg',
+        description: 'Foaming Hand Wash Nouveau 모델 화보입니다.',
+        media: ['foaming-hand-wash-nouveau-01.jpg', 'foaming-hand-wash-nouveau-02.jpg', 'foaming-hand-wash-nouveau-03.jpg', 'foaming-hand-wash-nouveau-04.jpg']
+          .map(fname => ({ type: 'image', src: 'uploads/model/' + fname })),
+      },
+      {
+        id: 'model-8',
+        title: 'Shade & Shine Duo',
+        role: 'Model Visual',
+        company: 'PORTRÉ',
+        mediaType: 'model',
+        isReal: true,
+        previewImage: 'uploads/model/shade-shine-duo-v2-04.jpg',
+        description: 'Shade & Shine Duo 모델 화보입니다.',
+        media: ['shade-shine-duo-v2-01.jpg', 'shade-shine-duo-v2-02.jpg', 'shade-shine-duo-v2-03.jpg', 'shade-shine-duo-v2-04.jpg', 'shade-shine-duo-v2-05.jpg']
+          .map(fname => ({ type: 'image', src: 'uploads/model/' + fname })),
+      },
+      {
         id: 'model-15',
         title: 'Daily Wear Mesh Cushion',
         role: 'Model Visual',
@@ -1490,18 +1573,6 @@ class Component extends DCLogic {
         previewImage: 'uploads/model/velvet-layer-cushion-matte-02.jpg',
         description: 'Velvet Layer Cushion Matte 모델 화보입니다.',
         media: ['velvet-layer-cushion-matte-01.jpg', 'velvet-layer-cushion-matte-02.jpg', 'velvet-layer-cushion-matte-03.jpg']
-          .map(fname => ({ type: 'image', src: 'uploads/model/' + fname })),
-      },
-      {
-        id: 'model-8',
-        title: 'Shade & Shine Duo',
-        role: 'Model Visual',
-        company: 'PORTRÉ',
-        mediaType: 'model',
-        isReal: true,
-        previewImage: 'uploads/model/shade-shine-duo-02.jpg',
-        description: 'Shade & Shine Duo 모델 화보입니다.',
-        media: ['shade-shine-duo-01.jpg', 'shade-shine-duo-02.jpg', 'shade-shine-duo-03.jpg']
           .map(fname => ({ type: 'image', src: 'uploads/model/' + fname })),
       },
       {
